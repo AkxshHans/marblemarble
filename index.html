@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vajra Stone — Quarry to Site</title>
-<meta name="description" content="Vajra Stone: premium granite, marble, sandstone, slate, onyx and quartzite, supplied direct from the quarry in Rajasthan to your construction site. No middlemen.">
+<title>Olympus Stoneworks — Quarry to Site</title>
+<meta name="description" content="Olympus Stoneworks: premium granite, marble, sandstone, slate, onyx and quartzite, supplied direct from the quarry in Rajasthan to your construction site. No middlemen.">
 <meta name="theme-color" content="#574438">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
 --bg:var(--cream);--wash:rgba(87,68,56,.05);
 --font:'Inter',Helvetica,Arial,sans-serif;--cond:'Barlow Condensed',Impact,sans-serif;
 --giant:clamp(220px,58vw,1100px);--h1:clamp(46px,9.5vw,170px);--test:clamp(32px,3.6vw,68px);--body:clamp(17px,1.1vw,21px);--ui:clamp(14px,.92vw,17px);
---m:clamp(20px,4.8vw,88px);--ease:cubic-bezier(.16,1,.3,1);--hd:clamp(74px,6vw,96px);color-scheme:light}
+--m:clamp(20px,4.8vw,88px);--ease:cubic-bezier(.16,1,.3,1);--hd:clamp(86px,7.4vw,112px);color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg);scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--body)/1.34 var(--font);letter-spacing:-.005em;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -46,6 +46,11 @@ html{scrollbar-width:thin;scrollbar-color:var(--hl) var(--cream)}
 
 /* mark / logo */
 .mark{width:clamp(28px,2.6vw,38px);aspect-ratio:1;flex:none}
+.brand-logo{height:clamp(50px,5.6vw,86px);width:auto;display:block}
+.ld-logo{height:clamp(52px,6.4vw,92px);width:auto}
+.logo-chip{background:var(--cream);display:inline-flex;align-items:center;padding:8px 14px;border-radius:12px}
+.vq-credit{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:var(--ui);text-transform:uppercase;opacity:.85}
+.vq-seal{width:28px;height:28px;border-radius:50%;object-fit:cover;flex:none}
 .mark svg{width:100%;height:100%;display:block}
 
 /* header + nav */
@@ -63,7 +68,7 @@ html{scrollbar-width:thin;scrollbar-color:var(--hl) var(--cream)}
 #nav ul{display:grid}#nav li{border-bottom:1px solid var(--line-c);overflow:hidden}
 #nav li a{display:flex;justify-content:space-between;align-items:baseline;text-decoration:none;font-family:var(--cond);font-weight:700;font-size:clamp(40px,min(8.4vw,9.6svh),150px);line-height:1;letter-spacing:-.03em;text-transform:uppercase;padding:.08em 0;transition:padding .5s var(--ease)}
 #nav li a:hover{padding-left:.25em;color:var(--hl)}#nav li a small{font-family:var(--font);font-weight:400;font-size:var(--ui);letter-spacing:0}
-.nvlogo{position:absolute;left:var(--m);top:calc((var(--hd) - 40px)/2);display:flex;align-items:center;gap:12px;text-decoration:none;font-size:var(--ui);text-transform:uppercase}
+.nvlogo{position:absolute;left:var(--m);top:calc(var(--hd)/2);transform:translateY(-50%);display:flex;align-items:center;gap:12px;text-decoration:none;font-size:var(--ui);text-transform:uppercase}
 .nvbig{position:absolute;right:var(--m);bottom:var(--m);width:clamp(110px,15vw,230px);aspect-ratio:4/5;border-radius:4px;object-fit:cover;box-shadow:0 0 0 1px var(--line-c);transform:rotate(2deg);transition:transform .8s var(--ease)}.nvbig:hover{transform:rotate(-1deg) scale(1.03)}
 .nvcap{position:absolute;right:var(--m);bottom:calc(var(--m) + 12px + clamp(110px,15vw,230px) * 1.25);font-size:12px;color:var(--mut);text-transform:uppercase;max-width:230px}
 .navclose{position:fixed;top:0;right:var(--m);height:var(--hd);z-index:81;align-items:center;display:none;font-size:var(--ui);text-transform:uppercase;color:var(--cream)}
@@ -217,7 +222,7 @@ select{color:var(--ink)}select option{background:var(--card);color:var(--ink)}
 
 /* footer */
 .ft{--bg:#574438;--ink:var(--cream);background:#574438;color:var(--cream);padding:30px var(--m) 28px;overflow:hidden}
-.big{font-family:var(--cond);font-weight:700;color:var(--hl);font-size:clamp(100px,30vw,580px);line-height:.8;letter-spacing:-.04em;display:flex;justify-content:center;overflow:hidden;padding-bottom:.08em}.big span{display:block}
+.big{font-family:var(--cond);font-weight:700;color:var(--hl);font-size:clamp(44px,12vw,250px);line-height:.8;letter-spacing:-.04em;display:flex;justify-content:center;overflow:hidden;padding-bottom:.08em}.big span{display:block}
 .js .big span{transform:translateY(105%);transition:transform 1.3s var(--ease)}.big.in span{transform:none}
 .fr{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px;font-size:var(--ui);text-transform:uppercase}.fr nav{display:flex;gap:22px;flex-wrap:wrap}.fr a{text-decoration:none}.fr a:hover{text-decoration:underline}
 
@@ -240,8 +245,8 @@ select{color:var(--ink)}select option{background:var(--card);color:var(--ink)}
 <body>
 
 <div id="loader" aria-hidden="true">
-  <svg class="ld-mark mark" viewBox="0 0 48 48"><polygon points="24,2 44,16 36,46 12,46 4,16" fill="none" stroke="#421c1f" stroke-width="2"/><polygon points="24,2 44,16 24,24" fill="#421c1f"/></svg>
-  <div class="ld-word" id="ldw"><span>V</span><span>A</span><span>J</span><span>R</span><span>A</span></div>
+  <img class="ld-mark ld-logo" src="img/olympus-logo.png" alt="Olympus Stoneworks">
+  <div class="ld-word" id="ldw"><span>O</span><span>L</span><span>Y</span><span>M</span><span>P</span><span>U</span><span>S</span></div>
   <div class="ld-bar"><i id="ldbar"></i></div>
   <div class="ld-meta"><span>Quarry to Site</span><span id="ldnum">0</span></div>
   <i class="ld-edge"></i>
@@ -249,11 +254,11 @@ select{color:var(--ink)}select option{background:var(--card);color:var(--ink)}
 
 <i class="edge l" aria-hidden="true"></i><i class="edge r" aria-hidden="true"></i>
 <header class="hd" id="hd">
-  <a class="brand" href="#intro" aria-label="Vajra Stone, home"><svg class="mark" viewBox="0 0 48 48"><polygon points="24,2 44,16 36,46 12,46 4,16" fill="none" stroke="currentColor" stroke-width="2"/><polygon points="24,2 44,16 24,24" fill="var(--hl)"/></svg><span>VAJRA <b>STONE</b></span></a>
+  <a class="brand" href="#intro" aria-label="Olympus Stoneworks, home"><img class="brand-logo" src="img/olympus-logo.png" alt="Olympus Stoneworks"></a>
   <div class="hbtns"><a class="hqa" href="#quote">Request a Quote</a><button id="mb" aria-expanded="false" aria-controls="nav">Menu</button></div>
 </header>
 <nav id="nav" aria-label="Main">
-  <a class="nvlogo" href="#intro"><svg class="mark" viewBox="0 0 48 48"><polygon points="24,2 44,16 36,46 12,46 4,16" fill="none" stroke="currentColor" stroke-width="2"/><polygon points="24,2 44,16 24,24" fill="var(--hl)"/></svg><span>Vajra Stone</span></a>
+  <a class="nvlogo" href="#intro"><span class="logo-chip"><img class="brand-logo" src="img/olympus-logo.png" alt="Olympus Stoneworks"></span></a>
   <ul>
     <li><a href="#stonewall">Stone <small>( 01 )</small></a></li>
     <li><a href="#catalogue">Catalogue <small>( 02 )</small></a></li>
@@ -306,7 +311,7 @@ select{color:var(--ink)}select option{background:var(--card);color:var(--ink)}
 <section id="story" data-pin>
   <div class="stage"><div>
     <p class="lab mut">( 01 — No Middlemen )</p>
-    <p class="story" id="storyTxt">Every slab leaves the quarry in Rajasthan and travels <b>straight to your site</b>. No trading desks, no resellers, no hands in between — just the stone, selected and graded, cut the way a builder needs it, at the price a middleman never has to mark up. This is Vajra Stone.</p>
+    <p class="story" id="storyTxt">Every slab leaves the quarry in Rajasthan and travels <b>straight to your site</b>. No trading desks, no resellers, no hands in between — just the stone, selected and graded, cut the way a builder needs it, at the price a middleman never has to mark up. This is Olympus Stoneworks.</p>
   </div></div>
 </section>
 
@@ -400,12 +405,12 @@ select{color:var(--ink)}select option{background:var(--card);color:var(--ink)}
       <div class="facts rv">
         <div><span class="lab">Based in</span>Rajasthan, India &mdash; stone sourced direct from the quarry</div>
         <div><span class="lab">Delivery</span>Pan-India, site-wise &mdash; coverage area to be confirmed</div>
-        <div><span class="lab">Phone / WhatsApp</span>Add phone number</div>
-        <div><span class="lab">Email</span>Add email address</div>
+        <div><span class="lab">Phone / WhatsApp</span><a href="tel:+919587000507">+91 95870 00507</a> &middot; <a href="tel:+919876427525">+91 98764 27525</a></div>
+        <div><span class="lab">Email</span><a href="mailto:Sadiksingh20000@icloud.com">Sadiksingh20000@icloud.com</a></div>
       </div>
       <figure class="vshot rv"><img src="img/01-grey-marble.jpg" alt="Grey marble slab with fine white veining"></figure>
-      <a class="wacard rv" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="Chat with Vajra Stone on WhatsApp"><b>Chat on WhatsApp</b><span class="mgo">Open &rarr;</span></a>
-      <p class="fill" style="margin-top:14px">Phone, email and exact delivery coverage are still placeholders &mdash; add your details before launch.</p>
+      <a class="wacard rv" href="https://wa.me/919587000507" target="_blank" rel="noopener" aria-label="Chat with Olympus Stoneworks on WhatsApp"><b>Chat on WhatsApp</b><span class="mgo">Open &rarr;</span></a>
+      <p class="fill" style="margin-top:14px">Exact delivery coverage by area is still being confirmed &mdash; call or WhatsApp us for your site's location.</p>
     </div>
     <form id="book" class="rv" novalidate>
       <h3>Request a Quote</h3>
@@ -424,12 +429,13 @@ select{color:var(--ink)}select option{background:var(--card);color:var(--ink)}
 </main>
 
 <footer class="ft">
-  <div class="big" id="big" aria-label="vajra"><span>V</span><span>A</span><span>J</span><span>R</span><span>A</span></div>
-  <div class="fr"><svg class="mark" viewBox="0 0 48 48"><polygon points="24,2 44,16 36,46 12,46 4,16" fill="none" stroke="currentColor" stroke-width="2"/><polygon points="24,2 44,16 24,24" fill="var(--hl)"/></svg><span>Quarry to Site</span><nav><a href="#stonewall">Stone</a><a href="#catalogue">Catalogue</a><a href="#applications">Applications</a><a href="#process">Process</a><a href="#quote">Quote</a></nav><span>&copy; 2026 Vajra Stone</span></div>
+  <div class="big" id="big" aria-label="olympus"><span>O</span><span>L</span><span>Y</span><span>M</span><span>P</span><span>U</span><span>S</span></div>
+  <div class="fr"><span class="logo-chip"><img class="brand-logo" src="img/olympus-logo.png" alt="Olympus Stoneworks"></span><span>Quarry to Site</span><nav><a href="#stonewall">Stone</a><a href="#catalogue">Catalogue</a><a href="#applications">Applications</a><a href="#process">Process</a><a href="#quote">Quote</a></nav><span>&copy; 2026 Olympus Stoneworks</span></div>
+  <div class="vq-credit"><img class="vq-seal" src="img/vainqueur-seal.jpg" alt="Vainqueur Agency"><span>Developed by <b>Vainqueur Agency</b></span></div>
 </footer>
 
 <aside class="pop" id="pop" aria-label="Get a quote">
-  <h3>Get a quote from<br>Vajra Stone</h3>
+  <h3>Get a quote from<br>Olympus Stoneworks</h3>
   <div class="popimg" aria-hidden="true"><img src="img/05-honey-flare.jpg" alt=""></div>
   <p class="mut" style="font-size:var(--ui);margin-bottom:12px">Tell us what you need — we'll get back to you with a direct, project-scale quote.</p>
   <a class="u" href="#quote" style="font-size:var(--ui)">Request a quote</a>
@@ -577,7 +583,7 @@ requestAnimationFrame(frame);
 /* quote form */
 $('#book').addEventListener('submit',e=>{e.preventDefault();const n=$('#f-name').value.trim(),ph=$('#f-phone').value.trim(),loc=$('#f-loc').value.trim(),ok=$('#ok');
   if(!n||!ph||!loc){ok.textContent='Please add your name, phone and project location.';return}
-  ok.textContent=`Thanks, ${n}. This form is a preview and isn't connected yet, so nothing was sent. Connect it to Vajra Stone's enquiry inbox or WhatsApp before launch.`});
+  ok.textContent=`Thanks, ${n}. This form is a preview and isn't connected yet, so nothing was sent. Connect it to Olympus Stoneworks' enquiry inbox or WhatsApp before launch.`});
 setTimeout(()=>$$('.rv,.split,#big').forEach(el=>el.classList.add('in')),12000);
 }
 </script>
